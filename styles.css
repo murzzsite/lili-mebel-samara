@@ -99,26 +99,29 @@ body { font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.6; colo
 .adv__title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 17px; margin-bottom: 10px; }
 .adv__desc { font-size: 14px; color: var(--text-2); line-height: 1.7; }
 
-/* ===== PRICE TABLE ===== */
+/* ===== PRICE TIERS ===== */
 .pricetable { padding: 88px 0; }
-.price-grid { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
-.price-row { display: grid; grid-template-columns: 1fr auto auto; gap: 24px; padding: 16px 24px; align-items: center; border-bottom: 1px solid var(--border); background: #fff; }
-.price-row:last-child { border-bottom: none; }
-.price-row:nth-child(even) { background: var(--bg-2); }
-.price-row--head { background: var(--accent); color: #fff; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
-.price-row--head span { color: #fff; }
-.price-row span { font-size: 15px; color: var(--text); }
-.price-val { font-family: 'Fraunces', serif; font-weight: 600; font-size: 17px; color: var(--accent); white-space: nowrap; }
-.price-days { font-size: 13px; color: var(--text-3); white-space: nowrap; }
-.price-row--note { grid-template-columns: 1fr; background: var(--accent-light); }
-.price-row--note span { font-size: 14px; color: var(--text-2); }
-.price-row--note a { color: var(--accent); font-weight: 600; text-decoration: none; }
-.price-row--note a:hover { text-decoration: underline; }
+.price-tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px; }
+.price-tier { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 18px; }
+.price-tier--accent { border-color: var(--accent); box-shadow: var(--shadow-lg); }
+.price-tier__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.price-tier__title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 22px; color: var(--text); }
+.price-tier__badge { padding: 4px 12px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; border-radius: 100px; }
+.price-tier__specs { list-style: none; display: flex; flex-direction: column; gap: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.price-tier__specs li { font-size: 13px; color: var(--text-2); line-height: 1.5; }
+.price-tier__specs li span { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-3); margin-bottom: 2px; }
+.price-tier__rows { display: flex; flex-direction: column; gap: 10px; }
+.price-tier__row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.price-tier__row span { font-size: 13px; color: var(--text-2); line-height: 1.4; }
+.price-tier__row b { font-family: 'Fraunces', serif; font-weight: 600; font-size: 16px; color: var(--accent); white-space: nowrap; }
+.price-note { max-width: 780px; margin: 0 auto; text-align: center; font-size: 14px; color: var(--text-2); line-height: 1.6; padding: 16px 20px; background: var(--accent-light); border-radius: var(--radius-sm); }
+.price-note a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.price-note a:hover { text-decoration: underline; }
 
 /* ===== PROCESS ===== */
 .process { padding: 88px 0; background: var(--bg-2); }
 .process__head { margin-bottom: 44px; }
-.steps-wrap { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.steps-wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .step { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 22px 18px; }
 .step--accent { border-color: var(--accent); background: var(--accent-light); }
 .step--warm { background: var(--accent); border-color: var(--accent); }
@@ -219,9 +222,7 @@ body { font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.6; colo
   .adv-grid { grid-template-columns: 1fr; }
   .footer__inner { grid-template-columns: 1fr 1fr; }
   .steps-wrap { grid-template-columns: repeat(2, 1fr); }
-  .price-row { grid-template-columns: 1fr auto; }
-  .price-days { display: none; }
-  .price-row--head span:last-child { display: none; }
+  .price-tiers { grid-template-columns: 1fr; }
   .pf-grid { grid-template-columns: 1fr 1fr; }
 }
 
